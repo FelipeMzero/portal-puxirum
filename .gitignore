@@ -1,0 +1,28 @@
+# Ambiente e Logs
+storage/logs/*
+!storage/logs/.gitkeep
+*.log
+
+# Backups
+storage/backups/*
+!storage/backups/.gitkeep
+
+# Arquivos temporários e do Sistema Operacional
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+*~
+*.tmp
+*.bak
+*.swp
+
+# IDEs e Editores de Código
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace

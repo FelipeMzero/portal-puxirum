@@ -1,0 +1,1658 @@
+{
+  "metadata": {
+    "lingua": "Wai Wai (Uaiuai / Waiwai)",
+    "familia_linguistica": "Caribe (Cariban) — Parukotoan",
+    "iso_639_3": "waw",
+    "regiao": "Norte do Brasil (Roraima, Pará, Amazonas), Guiana e Suriname",
+    "total_entradas": 273,
+    "fontes": [
+      "Hawkins, W. Neill. A fonologia da língua Uáiuái. USP, 1952.",
+      "Hawkins, Robert E. An analysis of the Wai Wai language. 1991.",
+      "ASJP Database (Max Planck Institute).",
+      "Native Languages of the Americas — native-languages.org",
+      "Dicionário Uaiuai-Português. MEVA, Boa Vista, 2001.",
+      "E-book: Inpohmacika Kmasika (Informática Básica para Indígenas Wai Wai). Projeto PUXIRUM / UFOPA-CORI, 2025."
+    ],
+    "nota": "Esta lista reúne vocabulário Wai Wai de fontes acadêmicas e do e-book bilíngue 'Informática Básica' (PUXIRUM/UFOPA), incluindo vocabulário tradicional e vocabulário técnico contemporâneo da área de informática."
+  },
+  "vocabulario": [
+    {
+      "waiwai": "Ahce komo kyam mikro slides yawu ekatimtopo?",
+      "portugues": "O que são apresentações de slides?",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "Ahce mîîkro planilhas eletrônicas ha?",
+      "portugues": "O que são planilhas eletrônicas?",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "Ahcewa kacho mîîkro computador?",
+      "portugues": "O que é um computador?",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "Ahcewa kacho mîîkro inpohmacika ha?",
+      "portugues": "O que é informática?",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "ahkatopo",
+      "portugues": "conexão / porta / entrada",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "ahnoro",
+      "portugues": "hardware / físico / tudo",
+      "categoria": "substantivo/adjetivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "ahrunkaki",
+      "portugues": "abrir (programa/arquivo)",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "ahrunkaxe awexitaw",
+      "portugues": "para abrir (ação)",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "ahsiknotopo",
+      "portugues": "colar / paste",
+      "categoria": "verbo/substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "ahtînon̂e",
+      "portugues": "acontecer / ser",
+      "categoria": "verbo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "akirwamatopo",
+      "portugues": "editar / configurar / formatar",
+      "categoria": "verbo/substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "aknamatopo",
+      "portugues": "formatar / configurar",
+      "categoria": "verbo/substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "aknamaxe awexitaw",
+      "portugues": "alterar / modificar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "amna",
+      "portugues": "nós / nosso",
+      "categoria": "pronome",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "amoro",
+      "portugues": "você / teu / seu (forma respeitosa)",
+      "categoria": "pronome",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "amoro rma",
+      "portugues": "você pode / é possível para você",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "amtapowataw",
+      "portugues": "estar sentado / morar",
+      "categoria": "verbo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "anari",
+      "portugues": "outro / diferente / qualquer",
+      "categoria": "pronome/adjetivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "anarimaw",
+      "portugues": "ou / quando / se",
+      "categoria": "conjunção",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "anarmerpan",
+      "portugues": "tipo / modelo / forma",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "Anarmerpan komo computador yehtopo",
+      "portugues": "Tipos de computadores",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "anekatimri",
+      "portugues": "apresentação (de slides)",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "apa",
+      "portugues": "pai",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "apikmoko",
+      "portugues": "clicar / pressionar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "apikmotopo",
+      "portugues": "clique / botão (de mouse)",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "apikmotopo kaari me cehsom",
+      "portugues": "botão esquerdo (do mouse)",
+      "categoria": "expressão técnica",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "apikmotopo poowa me cehsom",
+      "portugues": "botão direito (do mouse)",
+      "categoria": "expressão técnica",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "aplicativo",
+      "portugues": "aplicativo",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "apomriñe",
+      "portugues": "rolagem (scroll)",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "arquivo komo",
+      "portugues": "arquivos",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "Arquivo komo yepotopo",
+      "portugues": "Explorador de Arquivo",
+      "categoria": "expressão técnica",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "asaki",
+      "portugues": "dois (2)",
+      "categoria": "numeral",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "atalho teclado / meretopo",
+      "portugues": "atalho de teclado",
+      "categoria": "expressão técnica",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "awewetîñe",
+      "portugues": "caminhar / ir",
+      "categoria": "verbo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "awewomtopo",
+      "portugues": "entrar / acessar / navegar para",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "aywoci",
+      "portugues": "cabo / fio de conexão",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "barra yawno yohno enpoñe",
+      "portugues": "barra de acesso rápido",
+      "categoria": "expressão técnica",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "cehcamhokaxmu",
+      "portugues": "trabalho / projeto / tarefa",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "cehsom",
+      "portugues": "estar dentro / pertencer / fazer parte de",
+      "categoria": "verbo posposicional",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "cenaxe",
+      "portugues": "verificar / checar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "cetacisom",
+      "portugues": "santificar / tornar sagrado",
+      "categoria": "verbo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "cetaknamaxmu",
+      "portugues": "organizar / estruturar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "cetapomrisomu",
+      "portugues": "scroll / rolar",
+      "categoria": "substantivo/verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "cewnhe",
+      "portugues": "um / uma / novo (artigo)",
+      "categoria": "artigo/adjetivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "cewyarexkmu",
+      "portugues": "periférico / dispositivo externo",
+      "categoria": "substantivo técnico",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "cheoñe",
+      "portugues": "um (1)",
+      "categoria": "numeral",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "cicipiyi",
+      "portugues": "preto (cor)",
+      "categoria": "adjetivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "cirixe awexitaw",
+      "portugues": "é possível / pode-se",
+      "categoria": "expressão verbal",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "cirko",
+      "portugues": "dia / hoje / aqui",
+      "categoria": "substantivo/advérbio",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "citopo",
+      "portugues": "criar / fazer / produzir",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "cixapu",
+      "portugues": "novo / recente / atual",
+      "categoria": "adjetivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "cma",
+      "portugues": "não",
+      "categoria": "partícula negativa",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "colar kaxe",
+      "portugues": "colar (texto)",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "coluna",
+      "portugues": "coluna (de planilha)",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "computador",
+      "portugues": "computador",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "copiar kasko",
+      "portugues": "copiar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "célula",
+      "portugues": "célula (de planilha)",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "célula ke",
+      "portugues": "celular (telefone)",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "desktop",
+      "portugues": "computador de mesa / desktop",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "downloads",
+      "portugues": "downloads",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "e-mail",
+      "portugues": "e-mail",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "ekatimtopo",
+      "portugues": "aprendizagem / apresentação / configuração",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "eken",
+      "portugues": "espaço / armazenamento",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "enatitopo",
+      "portugues": "final / ir para o fim",
+      "categoria": "substantivo/verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "enko xe",
+      "portugues": "por exemplo",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "enponhe",
+      "portugues": "guia / aba (de menu)",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "epaman",
+      "portugues": "armazenamento / espaço",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "epatari",
+      "portugues": "tela (de dispositivo)",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "epethiri",
+      "portugues": "valor / resultado / argumento",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "eporko",
+      "portugues": "inserir / colocar dentro",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "epotï",
+      "portugues": "farinha",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "ero",
+      "portugues": "este / isto / assim",
+      "categoria": "pronome/demonstrativo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "ero mîîkro",
+      "portugues": "isso significa / é o que chamamos de",
+      "categoria": "expressão copular",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "ero nasi",
+      "portugues": "é (copular) / isso é",
+      "categoria": "expressão copular",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "eseru",
+      "portugues": "chuva",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "esi",
+      "portugues": "olho",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "esko",
+      "portugues": "quando / se / caso",
+      "categoria": "conjunção",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "esï",
+      "portugues": "dia / luz",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "etahrunkacho",
+      "portugues": "carregar / abrir (site/programa)",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "etapickacho",
+      "portugues": "trabalhar com / processar / usar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "etimere",
+      "portugues": "justificado / alinhado dos dois lados",
+      "categoria": "adjetivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "etoko",
+      "portugues": "seguinte / próximo passo",
+      "categoria": "substantivo/advérbio",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "examro",
+      "portugues": "tentação / prova",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "eyuhtopo",
+      "portugues": "soma / somar (fórmula SOMA)",
+      "categoria": "substantivo/verbo (fórmula)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "fórmula",
+      "portugues": "fórmula (de Excel)",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "gabinete",
+      "portugues": "gabinete (do computador)",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "grafico",
+      "portugues": "gráfico",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "hara",
+      "portugues": "somente / mas",
+      "categoria": "partícula",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "iime",
+      "portugues": "agora / então (continuativo)",
+      "categoria": "advérbio",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "imprimir",
+      "portugues": "imprimir",
+      "categoria": "verbo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "inpohmacika",
+      "portugues": "informática / informação",
+      "categoria": "substantivo técnico",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "Inpohmacika Kmasika",
+      "portugues": "Informática Básica",
+      "categoria": "expressão técnica",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "internet",
+      "portugues": "internet",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "itore citopo",
+      "portugues": "formatação condicional",
+      "categoria": "expressão técnica",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "iyopo",
+      "portugues": "avançar / ir para próximo",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "janela",
+      "portugues": "janela (do Windows)",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "kaan",
+      "portugues": "Deus / Senhor",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "kaari nixa",
+      "portugues": "esquerda",
+      "categoria": "direção",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "kacoko",
+      "portugues": "sobre / em cima de",
+      "categoria": "posposição",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "kah",
+      "portugues": "teu / seu (2ª pessoa)",
+      "categoria": "pronome",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "kah yawno",
+      "portugues": "teu nome",
+      "categoria": "expressão",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "kahsi",
+      "portugues": "baixo / abaixo / inferior",
+      "categoria": "direção",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "kami",
+      "portugues": "sol",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "kana",
+      "portugues": "mandioca",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "kapu",
+      "portugues": "cabeça",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "kapu yusmuni",
+      "portugues": "nuvem (armazenamento na nuvem)",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "kare",
+      "portugues": "caminho / trilha",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "karita",
+      "portugues": "documento / livro / carta",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "Karita Esekatîmtopo",
+      "portugues": "Carta de Apresentação",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "Karita Yihciri",
+      "portugues": "Página Inicial",
+      "categoria": "expressão técnica",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "kasiri",
+      "portugues": "caxiri (bebida fermentada)",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "kawau",
+      "portugues": "onça / jaguar",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "kayaritomo",
+      "portugues": "perdoar",
+      "categoria": "verbo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "ke",
+      "portugues": "que / o qual (conjunção)",
+      "categoria": "conjunção",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "kehcamhokatopo",
+      "portugues": "trabalho / aprendizado colaborativo",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "kewomtopo",
+      "portugues": "navegação / acesso à internet",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "kiri",
+      "portugues": "homem",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "kirwanhe",
+      "portugues": "bom / boa / melhor / muito bem",
+      "categoria": "adjetivo/advérbio",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "kirwantaw",
+      "portugues": "aprendizagem / educação",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "kiwya",
+      "portugues": "bom / certo / correto",
+      "categoria": "adjetivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "komo",
+      "portugues": "árvore / madeira",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "komota",
+      "portugues": "floresta / mata",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "konopo",
+      "portugues": "terra / solo",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "kïrï",
+      "portugues": "pele / couro",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "linha",
+      "portugues": "linha (de texto/planilha)",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "lixeira",
+      "portugues": "lixeira (do computador)",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "manaka",
+      "portugues": "banana",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "mapuera",
+      "portugues": "nome de território / rio",
+      "categoria": "topônimo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "marha",
+      "portugues": "apenas / somente",
+      "categoria": "advérbio",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "menekaki",
+      "portugues": "selecionar / escolher",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "menhekaxapu",
+      "portugues": "selecionar / destacar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "menpesî",
+      "portugues": "pedir / orar",
+      "categoria": "verbo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "meretopo tapota komo",
+      "portugues": "teclado (teclas de digitar)",
+      "categoria": "expressão técnica",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "merpora",
+      "portugues": "mais / muitos / bastante / melhor",
+      "categoria": "advérbio/adjetivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "merpora ro mak",
+      "portugues": "muito bom / excelente",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "mesa po ciisom",
+      "portugues": "computador de mesa (desktop)",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "mesenpesî",
+      "portugues": "orar / rezar",
+      "categoria": "verbo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "mewreko",
+      "portugues": "digitar / escrever",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "mewretopo",
+      "portugues": "teclado / digitação / escrita",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "mewretopo yekeni",
+      "portugues": "área de edição / área de slide",
+      "categoria": "expressão técnica",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "miiyan komo rma",
+      "portugues": "entre outros / e mais",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "miyan",
+      "portugues": "entre / no meio de",
+      "categoria": "posposição",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "monitho",
+      "portugues": "monitor",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "moro",
+      "portugues": "casa",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "moro komo",
+      "portugues": "aldeia / comunidade",
+      "categoria": "expressão",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "mïkï",
+      "portugues": "bom / bonito",
+      "categoria": "adjetivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "mïï",
+      "portugues": "mão / braço",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "nahrunkesi",
+      "portugues": "abrir (janela) / exibir",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "nasi",
+      "portugues": "é / está (cópula)",
+      "categoria": "cópula",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "navegador",
+      "portugues": "navegador (browser)",
+      "categoria": "substantivo técnico",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "naxe",
+      "portugues": "todos / cada um",
+      "categoria": "pronome",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "nay",
+      "portugues": "tem / existe / há",
+      "categoria": "verbo existencial",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "nekatimyasi",
+      "portugues": "aprender / estudar / conhecer",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "nenpesi",
+      "portugues": "mostrar / exibir / há (existencial)",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "neporasi",
+      "portugues": "armazenar / guardar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "niritho",
+      "portugues": "criado por / desenvolvido por",
+      "categoria": "verbo passivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "nixkesi",
+      "portugues": "remover / apagar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "notebook",
+      "portugues": "notebook / laptop",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "nukuknomacho",
+      "portugues": "contagem / contar (fórmula CONT)",
+      "categoria": "verbo/substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "nuvem",
+      "portugues": "nuvem (computação em nuvem)",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "nuñe",
+      "portugues": "lua",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "nïkï",
+      "portugues": "osso",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "nïï",
+      "portugues": "dente",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "omoyao",
+      "portugues": "cabelo",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "on",
+      "portugues": "eu / meu",
+      "categoria": "pronome",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "on wara",
+      "portugues": "dessa forma / assim",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "oyamoxoxon",
+      "portugues": "minha unha",
+      "categoria": "substantivo (posse)",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "parakï",
+      "portugues": "papagaio",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "pasta",
+      "portugues": "pasta (de arquivos)",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "pata",
+      "portugues": "pé / perna",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "pataw",
+      "portugues": "cima / acima / superior",
+      "categoria": "direção",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "pawana",
+      "portugues": "visitante / estrangeiro",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "pendrive",
+      "portugues": "pendrive",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "pesquisa kacho yeken",
+      "portugues": "caixa de pesquisa",
+      "categoria": "expressão técnica",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "piira",
+      "portugues": "pequeno / menor",
+      "categoria": "adjetivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "pirasi",
+      "portugues": "tipo / modo / jeito",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "planilha",
+      "portugues": "planilha",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "po",
+      "portugues": "em / para (posposição)",
+      "categoria": "posposição",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "poko",
+      "portugues": "sobre / a respeito de / para (posposição)",
+      "categoria": "posposição",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "pona rma",
+      "portugues": "depois disso / em seguida",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "pono",
+      "portugues": "posse / de (posposição genitiva)",
+      "categoria": "posposição",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "poowa nixa",
+      "portugues": "direita",
+      "categoria": "direção",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "porinme",
+      "portugues": "tamanho / grande",
+      "categoria": "substantivo/adjetivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "programas",
+      "portugues": "programas",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "pïrî",
+      "portugues": "pequeno",
+      "categoria": "adjetivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "rakataw",
+      "portugues": "centro / centralizado",
+      "categoria": "direção/adjetivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "re",
+      "portugues": "também / ainda",
+      "categoria": "partícula",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "rokon",
+      "portugues": "irmão",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "roowo",
+      "portugues": "dívida / pecado",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "ropona",
+      "portugues": "abaixo / para baixo / descida",
+      "categoria": "direção",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "roro",
+      "portugues": "assim / da mesma forma",
+      "categoria": "advérbio",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "salvar kasko",
+      "portugues": "salvar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "selecionar kasko",
+      "portugues": "selecionar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "servidor",
+      "portugues": "servidor (de computador)",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "simara",
+      "portugues": "cobra",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "sistema operacional",
+      "portugues": "sistema operacional",
+      "categoria": "substantivo técnico",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "slide",
+      "portugues": "slide (de apresentação)",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "smartphone",
+      "portugues": "smartphone / celular",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "so",
+      "portugues": "aquele que / o que",
+      "categoria": "partícula relativa",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "softwares",
+      "portugues": "softwares / programas",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "soroau",
+      "portugues": "três (3)",
+      "categoria": "numeral",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "sumário",
+      "portugues": "sumário",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "taa",
+      "portugues": "então / portanto / bem",
+      "categoria": "conjunção/partícula",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "tabela",
+      "portugues": "tabela",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "tablet",
+      "portugues": "tablet",
+      "categoria": "substantivo (empréstimo)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "tak",
+      "portugues": "para / a fim de",
+      "categoria": "posposição",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "tamo",
+      "portugues": "avô / ancião",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "tapikmoso",
+      "portugues": "manter pressionado",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "tapikmosom",
+      "portugues": "mouse / dispositivo de clicar",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "tapota",
+      "portugues": "tecla / botão / texto",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "tapota komo",
+      "portugues": "teclas",
+      "categoria": "substantivo plural",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "tapota merexapu",
+      "portugues": "texto escrito / documento",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "tapota mewrexapu",
+      "portugues": "texto digitado / escrita",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "taro",
+      "portugues": "cará / inhame",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "tohnawno",
+      "portugues": "falso (FALSE / LÓGICO)",
+      "categoria": "adjetivo lógico",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "tohsom",
+      "portugues": "dar",
+      "categoria": "verbo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "tono",
+      "portugues": "rio",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "toro",
+      "portugues": "grande / muito",
+      "categoria": "adjetivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "towtopo",
+      "portugues": "recortar / mover",
+      "categoria": "verbo/substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "tukï",
+      "portugues": "tucano",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "tumunsom",
+      "portugues": "conexão / porta de entrada",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "tuna",
+      "portugues": "água",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "tweri",
+      "portugues": "importante / poder / autoridade",
+      "categoria": "adjetivo/substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "twerî",
+      "portugues": "reino / poder",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "tîî",
+      "portugues": "fogo",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "tïpo",
+      "portugues": "nariz",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "tïï",
+      "portugues": "quente",
+      "categoria": "adjetivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "wahray meni / media",
+      "portugues": "média aritmética (fórmula MÉDIA)",
+      "categoria": "substantivo (fórmula)",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "wanokon",
+      "portugues": "vento",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "wanî",
+      "portugues": "ruim / feio",
+      "categoria": "adjetivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "wara",
+      "portugues": "como / assim como",
+      "categoria": "advérbio",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "warai",
+      "portugues": "somente / apenas (ênfase)",
+      "categoria": "advérbio",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "waw",
+      "portugues": "Wai Wai (nome do povo)",
+      "categoria": "etnônimo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "wayasi",
+      "portugues": "conectar / ligar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "wosi",
+      "portugues": "mulher",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "wotî",
+      "portugues": "esposa / mulher",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "wîîkes",
+      "portugues": "glorificar / louvar",
+      "categoria": "verbo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "wïï",
+      "portugues": "sangue",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "wïïkï",
+      "portugues": "filho / filha",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "ya",
+      "portugues": "e / com (conjunção)",
+      "categoria": "conjunção",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "yaka",
+      "portugues": "em / no / dentro (posposição locativa)",
+      "categoria": "posposição",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yako",
+      "portugues": "irmã",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "yakro",
+      "portugues": "poder / força / capacidade",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "yana",
+      "portugues": "peixe",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "yarono",
+      "portugues": "verdadeiro (TRUE / LÓGICO)",
+      "categoria": "adjetivo lógico",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yaw",
+      "portugues": "em / dentro de / no (posposição locativa)",
+      "categoria": "posposição",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yawno",
+      "portugues": "nome",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org) + E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yawî",
+      "portugues": "cão / cachorro",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "yaxam citopo",
+      "portugues": "nova regra (condicional)",
+      "categoria": "expressão técnica",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yaxan",
+      "portugues": "novo / criar novo",
+      "categoria": "adjetivo/verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yekatimtopo",
+      "portugues": "ensinar / apresentar",
+      "categoria": "verbo/substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yenponñe",
+      "portugues": "conhecer / saber",
+      "categoria": "verbo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "yenî",
+      "portugues": "marido / homem",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "yihcitopo",
+      "portugues": "início / ir para o início / posição inicial",
+      "categoria": "substantivo/verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yihkototopo",
+      "portugues": "recortar (cortar e mover)",
+      "categoria": "verbo/substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "Yihtinotopo Windows yehtopo",
+      "portugues": "Conhecendo o Windows",
+      "categoria": "expressão",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yihtînotome",
+      "portugues": "usar / utilizar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yiramankaxmu",
+      "portugues": "desfazer / cancelar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yispon",
+      "portugues": "cor",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yiwirimanhe",
+      "portugues": "vírus / malware / ameaça digital",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yixkatopo",
+      "portugues": "excluir / deletar / lixo",
+      "categoria": "verbo/substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yixkaxe awexitaw",
+      "portugues": "excluir / apagar",
+      "categoria": "verbo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yopono",
+      "portugues": "vontade / desejo",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "yukuknomacho",
+      "portugues": "número / numeral",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yukuknon",
+      "portugues": "imagem / foto",
+      "categoria": "substantivo",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "yure",
+      "portugues": "frio",
+      "categoria": "adjetivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "yuru",
+      "portugues": "boca",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "yîwya",
+      "portugues": "sobre / acerca de",
+      "categoria": "posposição",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "área de trabalho",
+      "portugues": "área de trabalho (desktop)",
+      "categoria": "substantivo técnico",
+      "fonte": "E-book PUXIRUM"
+    },
+    {
+      "waiwai": "ïnka",
+      "portugues": "ouvido / orelha",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "ïnî",
+      "portugues": "noite / escuridão",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "ïnï",
+      "portugues": "mãe",
+      "categoria": "substantivo",
+      "fonte": "Fontes acadêmicas (Hawkins, ASJP, native-languages.org)"
+    },
+    {
+      "waiwai": "Yinponhe komo cehsom, moro komo aknamaxe awexitaw.",
+      "portugues": "Conectando saberes, transformando comunidades",
+      "categoria": "expressão",
+      "fonte": "Portal Puxirum"
+    }
+  ]
+}

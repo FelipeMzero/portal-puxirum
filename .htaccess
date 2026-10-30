@@ -1,0 +1,46 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Exclui pasta admin das reescritas de URL
+    RewriteRule ^admin/(.*)$ admin/$1 [L]
+    RewriteRule ^admin$ admin/ [L]
+
+    # URLs amigáveis para notícias e cursos (oculta .php?id=)
+    RewriteRule ^noticia/([^/]+)/?$ public/pages/noticia.php?slug=$1 [L,QSA]
+    RewriteRule ^curso/([^/]+)/?$ public/pages/curso.php?slug=$1 [L,QSA]
+
+    # Rewrite URLs amigaveis - remove /public/ da URL
+    RewriteRule ^pages/(.*)$ public/pages/$1 [L,QSA]
+    RewriteRule ^actions/(.*)$ public/actions/$1 [L,QSA]
+    RewriteRule ^assets/(.*)$ public/assets/$1 [L,QSA]
+
+    # Remove .php da URL se o arquivo .php existir
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} !\.php$
+    RewriteCond %{REQUEST_FILENAME}.php -f
+    RewriteRule ^(.+)$ $1.php [L,QSA]
+
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+<IfModule mod_autoindex.c>
+    Options -Indexes
+</IfModule>
+
+# Protect sensitive files
+<FilesMatch "\.(sql|md|log|env|bak|old)$">
+    Require all denied
+</FilesMatch>

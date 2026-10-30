@@ -1,0 +1,35 @@
+============================================
+  PASTA DE IMAGENS - Portal Puxirum
+============================================
+
+Coloque as imagens do site nesta pasta.
+O sistema procura os seguintes arquivos:
+
+HERO (imagem de fundo da página inicial):
+  - hero-bg.jpg
+
+SEÇÃO SOBRE:
+  - sobre.jpg
+
+NOTÍCIAS (uma imagem por notícia):
+  - noticia-1.jpg
+  - noticia-2.jpg
+  - noticia-3.jpg
+
+CURSOS (uma imagem por curso, pelo slug):
+  - curso-informatica.jpg
+  - curso-google.jpg
+  - curso-ciberseguranca.jpg
+  - curso-navegacao.jpg
+  - curso-seguranca.jpg
+  - curso-pix.jpg
+
+DEPOIMENTOS (foto de cada depoimento):
+  - depoimento-1.jpg
+  - depoimento-2.jpg
+  - depoimento-3.jpg
+
+OBSERVAÇÕES:
+  - Formatos aceitos: .jpg, .jpeg, .png, .webp
+  - Tamanho recomendado: 800x600px para cards, 1920x1080px para hero
+  - Se a imagem não existir, um placeholder colorido será exibido

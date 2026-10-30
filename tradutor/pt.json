@@ -1,0 +1,5217 @@
+{
+    "metadata": {
+        "lingua": "Português (Brasil)",
+        "descricao": "Vocabulário completo extraído do Portal Puxirum da TI para tradução ao Wai Wai",
+        "total_entradas": 651
+    },
+    "vocabulario": [
+        {
+            "id": 1,
+            "portugues": "Home",
+            "categoria": "navegação",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 2,
+            "portugues": "Sobre",
+            "categoria": "navegação",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 3,
+            "portugues": "Notícias",
+            "categoria": "navegação",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 4,
+            "portugues": "Cursos",
+            "categoria": "navegação",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 5,
+            "portugues": "Materiais",
+            "categoria": "navegação",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 6,
+            "portugues": "Galeria",
+            "categoria": "navegação",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 7,
+            "portugues": "Contato",
+            "categoria": "navegação",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 8,
+            "portugues": "Forum",
+            "categoria": "navegação",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 9,
+            "portugues": "Wai Wai",
+            "categoria": "navegação",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 10,
+            "portugues": "Entrar",
+            "categoria": "navegação",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 11,
+            "portugues": "Cadastrar",
+            "categoria": "navegação",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 12,
+            "portugues": "Sair",
+            "categoria": "navegação",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 13,
+            "portugues": "Minha Área",
+            "categoria": "navegação",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 14,
+            "portugues": "Abrir menu",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 15,
+            "portugues": "Fechar menu",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 16,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 17,
+            "portugues": "Pular para o conteudo principal",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 18,
+            "portugues": "Traduzir para Wai Wai",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 19,
+            "portugues": "Acessibilidade e Texto",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 20,
+            "portugues": "Ajustar acessibilidade e texto",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 21,
+            "portugues": "Acessibilidade",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 22,
+            "portugues": "Opções de acessibilidade",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 23,
+            "portugues": "Sobre Acessibilidade",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 24,
+            "portugues": "Expandir\/Recolher",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 25,
+            "portugues": "O sistema de acessibilidade do site foi desenvolvido para garantir uma experiência mais inclusiva, confortável e adaptável para todos os usuários. Entre os principais recursos disponíveis, está o controle de tamanho da fonte, que permite aumentar ou diminuir os textos da página de forma simples e rápida, facilitando a leitura para pessoas com baixa visão, dificuldades visuais ou preferência por letras maiores.",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 26,
+            "portugues": "Além disso, o site conta com o modo de alto contraste, que altera as cores da interface para combinações mais visíveis e acessíveis, proporcionando melhor identificação dos elementos na tela, maior conforto visual e navegação mais eficiente em diferentes condições de iluminação.",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 27,
+            "portugues": "Essas funcionalidades foram implementadas pensando na acessibilidade digital, promovendo inclusão, autonomia e melhor usabilidade para todos os públicos, seguindo boas práticas de experiência do usuário e acessibilidade na web.",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 28,
+            "portugues": "Tamanho do Texto",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 29,
+            "portugues": "Diminuir fonte",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 30,
+            "portugues": "Aumentar fonte",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 31,
+            "portugues": "Tamanho Padrão",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 32,
+            "portugues": "Resetar tamanho da fonte",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 33,
+            "portugues": "Visualização",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 34,
+            "portugues": "Modo Escuro",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 35,
+            "portugues": "Alternar modo escuro",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 36,
+            "portugues": "Alto Contraste",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 37,
+            "portugues": "Alternar alto contraste",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 38,
+            "portugues": "Tecnologia e inclusão digital para comunidades do Oeste do Pará. Um projeto de extensão da UFOPA.",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 39,
+            "portugues": "Navegação",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 40,
+            "portugues": "Início",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 41,
+            "portugues": "Privacidade",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 42,
+            "portugues": "Recursos",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 43,
+            "portugues": "UFOPA — Campus Oriximiná",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 44,
+            "portugues": "Oriximiná, Pará",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 45,
+            "portugues": "Ação de Extensão — UFOPA",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 46,
+            "portugues": "Portal Puxirum da TI — UFOPA. Tecnologia e inclusão na Amazônia.",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "Ya",
+            "traduzido": true
+        },
+        {
+            "id": 47,
+            "portugues": "Utilizamos cookies essenciais para o funcionamento da plataforma. Ao continuar navegando, você aceita nossa Política de Privacidade.",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 48,
+            "portugues": "Aceitar",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 49,
+            "portugues": "Conectando saberes, transformando comunidades",
+            "categoria": "home-hero",
+            "fonte": "index.php",
+            "waiwai": "Yinponhe komo cehsom, moro komo aknamaxe awexitaw.",
+            "traduzido": true
+        },
+        {
+            "id": 50,
+            "portugues": "O Projeto Puxirum da TI promove educação tecnológica e inclusão social na Amazônia.",
+            "categoria": "home-hero",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 51,
+            "portugues": "Conheça o Projeto",
+            "categoria": "home-hero",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 52,
+            "portugues": "Ver Cursos",
+            "categoria": "home-hero",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 53,
+            "portugues": "Últimas Notícias",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 54,
+            "portugues": "Fique por dentro das novidades",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 55,
+            "portugues": "Acessar",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 56,
+            "portugues": "Cursos e Oficinas",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 57,
+            "portugues": "Aprenda novas habilidades",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 58,
+            "portugues": "Materiais Gratuitos",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 59,
+            "portugues": "Recursos para download",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 60,
+            "portugues": "Depoimentos",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 61,
+            "portugues": "Histórias de sucesso",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 62,
+            "portugues": "O que é o Puxirum da Tecnologia da Informação",
+            "categoria": "home-sobre",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 63,
+            "portugues": "O Puxirum TI é uma iniciativa da UFOPA que visa democratizar o acesso à tecnologia e promover a inclusão digital nas comunidades amazônicas.",
+            "categoria": "home-sobre",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 64,
+            "portugues": "Através de cursos gratuitos, oficinas práticas e materiais educativos, conectamos pessoas de todas as idades ao mundo digital, fortalecendo vínculos comunitários e gerando oportunidades.",
+            "categoria": "home-sobre",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 65,
+            "portugues": "Saiba Mais",
+            "categoria": "home-sobre",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 66,
+            "portugues": "O que está acontecendo",
+            "categoria": "home-noticias",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 67,
+            "portugues": "Acompanhe as últimas novidades e ações do projeto",
+            "categoria": "home-noticias",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 68,
+            "portugues": "Ler Mais →",
+            "categoria": "home-noticias",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 69,
+            "portugues": "Ver todas as notícias",
+            "categoria": "home-noticias",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 70,
+            "portugues": "Nossos Cursos",
+            "categoria": "home-cursos",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 71,
+            "portugues": "Capacitação gratuita para toda a comunidade",
+            "categoria": "home-cursos",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 72,
+            "portugues": "Ver detalhes",
+            "categoria": "home-cursos",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 73,
+            "portugues": "Materiais e Apostilas",
+            "categoria": "home-materiais",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 74,
+            "portugues": "Recursos gratuitos para seu aprendizado",
+            "categoria": "home-materiais",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 75,
+            "portugues": "O Que Dizem Nossos Alunos",
+            "categoria": "home-depoimentos",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 76,
+            "portugues": "Histórias reais de quem viveu a experiência Puxirum",
+            "categoria": "home-depoimentos",
+            "fonte": "index.php",
+            "waiwai": "Puxirum epethiri wara.",
+            "traduzido": true
+        },
+        {
+            "id": 77,
+            "portugues": "Ver Todos os Depoimentos",
+            "categoria": "home-depoimentos",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 78,
+            "portugues": "Registros do Projeto",
+            "categoria": "home-galeria",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 79,
+            "portugues": "Momentos dos nossos encontros e atividades",
+            "categoria": "home-galeria",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 80,
+            "portugues": "Ver Galeria Completa",
+            "categoria": "home-galeria",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 81,
+            "portugues": "Parcerias",
+            "categoria": "home-parceiros",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 82,
+            "portugues": "Instituições Parceiras",
+            "categoria": "home-parceiros",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 83,
+            "portugues": "Nossa Equipe",
+            "categoria": "home-equipe",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 84,
+            "portugues": "Quem Faz Acontecer",
+            "categoria": "home-equipe",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 85,
+            "portugues": "Faça Parte do Puxirum da TI",
+            "categoria": "home-cta",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 86,
+            "portugues": "Inscreva-se em nossos cursos gratuitos e transforme sua relação com a tecnologia. A inclusão digital começa aqui.",
+            "categoria": "home-cta",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 87,
+            "portugues": "Inscreva-se Já",
+            "categoria": "home-cta",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 88,
+            "portugues": "Sobre o Puxirum da TI",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 89,
+            "portugues": "Missão",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 90,
+            "portugues": "Democratizar o acesso às tecnologias da informação e desenvolver o pensamento computacional em comunidades do Oeste do Pará, promovendo inclusão digital e cidadania.",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 91,
+            "portugues": "Visão",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 92,
+            "portugues": "Ser referência em projetos de extensão em tecnologia da informação na região amazônica, formando cidadãos preparados para o mundo digital e despertando vocações tecnológicas.",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 93,
+            "portugues": "Valores",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 94,
+            "portugues": "Nossos Princípios",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 95,
+            "portugues": "Inclusão",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 96,
+            "portugues": "Colaboração",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 97,
+            "portugues": "Conhecimento",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 98,
+            "portugues": "Inovação",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 99,
+            "portugues": "Impacto",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 100,
+            "portugues": "Números do Projeto",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 101,
+            "portugues": "Pessoas Atendidas",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 102,
+            "portugues": "Cursos Realizados",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 103,
+            "portugues": "Comunidades Alcançadas",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 104,
+            "portugues": "Discentes Envolvidos",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 105,
+            "portugues": "Público Estimado",
+            "categoria": "sobre",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 106,
+            "portugues": "Buscar cursos…",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "Ekatimtopo cenaxe...",
+            "traduzido": true
+        },
+        {
+            "id": 107,
+            "portugues": "Todos os níveis",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 108,
+            "portugues": "Iniciante",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 109,
+            "portugues": "Intermediário",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 110,
+            "portugues": "Avançado",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 111,
+            "portugues": "Todos os status",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 112,
+            "portugues": "Inscrições Abertas",
+            "categoria": "cursos",
+            "fonte": "helpers.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 113,
+            "portugues": "Em Andamento",
+            "categoria": "cursos",
+            "fonte": "helpers.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 114,
+            "portugues": "Concluído",
+            "categoria": "cursos",
+            "fonte": "helpers.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 115,
+            "portugues": "Filtrar",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 116,
+            "portugues": "Limpar",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 117,
+            "portugues": "vagas",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 118,
+            "portugues": "Participar",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 119,
+            "portugues": "Assistir",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 120,
+            "portugues": "Fórum",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 121,
+            "portugues": "Nenhum curso encontrado.",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "Ekatimtopo komo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 122,
+            "portugues": "Curso não encontrado",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "Ekatimtopo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 123,
+            "portugues": "Curso não encontrado.",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "Ekatimtopo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 124,
+            "portugues": "horas",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 125,
+            "portugues": "Preencha nome e e-mail.",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 126,
+            "portugues": "Este e-mail já está inscrito neste curso.",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 127,
+            "portugues": "Inscrição realizada com sucesso! Entraremos em contato em breve.",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 128,
+            "portugues": "Você está matriculado neste curso!",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "Ero ekatimtopo yaw awewomtopo!",
+            "traduzido": true
+        },
+        {
+            "id": 129,
+            "portugues": "Acesse as aulas e participe dos tópicos de dúvidas no fórum oficial do curso.",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 130,
+            "portugues": "Assistir Aulas",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 131,
+            "portugues": "Fórum do Curso",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 132,
+            "portugues": "Materiais do Curso",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 133,
+            "portugues": "Avaliações",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 134,
+            "portugues": "O que os alunos dizem",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 135,
+            "portugues": "avaliação(ões)",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "epethiri komo",
+            "traduzido": true
+        },
+        {
+            "id": 136,
+            "portugues": "Anônimo",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 137,
+            "portugues": "Nenhuma avaliação ainda. Seja o primeiro a avaliar!",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "Epethiri komo re. Amoro kmasika!",
+            "traduzido": true
+        },
+        {
+            "id": 138,
+            "portugues": "Inscreva-se neste curso",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 139,
+            "portugues": "Nome completo",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 140,
+            "portugues": "E-mail",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "e-mail",
+            "traduzido": true
+        },
+        {
+            "id": 141,
+            "portugues": "Telefone (opcional)",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 142,
+            "portugues": "Inscrever-se",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 143,
+            "portugues": "Buscar notícias…",
+            "categoria": "noticias",
+            "fonte": "noticias.php",
+            "waiwai": "Cixapu komo cenaxe...",
+            "traduzido": true
+        },
+        {
+            "id": 144,
+            "portugues": "Buscar",
+            "categoria": "noticias",
+            "fonte": "noticias.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 145,
+            "portugues": "Nenhuma notícia encontrada.",
+            "categoria": "noticias",
+            "fonte": "noticias.php",
+            "waiwai": "Cixapu komo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 146,
+            "portugues": "Notícia não encontrada",
+            "categoria": "noticia",
+            "fonte": "noticia.php",
+            "waiwai": "Cixapu nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 147,
+            "portugues": "Notícia não encontrada.",
+            "categoria": "noticia",
+            "fonte": "noticia.php",
+            "waiwai": "Cixapu nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 148,
+            "portugues": "Outras Notícias",
+            "categoria": "noticia",
+            "fonte": "noticia.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 149,
+            "portugues": "Relacionadas",
+            "categoria": "noticia",
+            "fonte": "noticia.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 150,
+            "portugues": "Todos os tipos",
+            "categoria": "materiais",
+            "fonte": "materiais.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 151,
+            "portugues": "Apostila",
+            "categoria": "materiais",
+            "fonte": "materiais.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 152,
+            "portugues": "Slides",
+            "categoria": "materiais",
+            "fonte": "materiais.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 153,
+            "portugues": "Exercícios",
+            "categoria": "materiais",
+            "fonte": "materiais.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 154,
+            "portugues": "Manual",
+            "categoria": "materiais",
+            "fonte": "materiais.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 155,
+            "portugues": "Outro",
+            "categoria": "materiais",
+            "fonte": "materiais.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 156,
+            "portugues": "Todos os cursos",
+            "categoria": "materiais",
+            "fonte": "materiais.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 157,
+            "portugues": "Download",
+            "categoria": "materiais",
+            "fonte": "materiais.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 158,
+            "portugues": "Indisponivel",
+            "categoria": "materiais",
+            "fonte": "materiais.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 159,
+            "portugues": "Nenhum material encontrado.",
+            "categoria": "materiais",
+            "fonte": "materiais.php",
+            "waiwai": "Karita komo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 160,
+            "portugues": "Galeria de Fotos",
+            "categoria": "galeria",
+            "fonte": "galeria.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 161,
+            "portugues": "Nenhuma foto na galeria ainda.",
+            "categoria": "galeria",
+            "fonte": "galeria.php",
+            "waiwai": "Yukuknon re.",
+            "traduzido": true
+        },
+        {
+            "id": 162,
+            "portugues": "Fechar",
+            "categoria": "galeria",
+            "fonte": "galeria.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 163,
+            "portugues": "Token de segurança inválido. Recarregue a página.",
+            "categoria": "geral",
+            "fonte": "contato.php",
+            "waiwai": "Token yaka. Página recarregar kasko.",
+            "traduzido": true
+        },
+        {
+            "id": 164,
+            "portugues": "Preencha todos os campos.",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 165,
+            "portugues": "E-mail inválido.",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "E-mail yaka.",
+            "traduzido": true
+        },
+        {
+            "id": 166,
+            "portugues": "Mensagem enviada com sucesso! Entraremos em contato em breve.",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 167,
+            "portugues": "Localização",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 168,
+            "portugues": "Redes Sociais",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 169,
+            "portugues": "Acompanhe o projeto nas redes sociais",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 170,
+            "portugues": "Mensagem",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 171,
+            "portugues": "Envie sua mensagem",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 172,
+            "portugues": "Nome",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "yawno",
+            "traduzido": true
+        },
+        {
+            "id": 173,
+            "portugues": "Assunto",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 174,
+            "portugues": "Enviar Mensagem",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 175,
+            "portugues": "Nenhum depoimento publicado ainda.",
+            "categoria": "depoimentos",
+            "fonte": "depoimentos.php",
+            "waiwai": "Epethiri komo re.",
+            "traduzido": true
+        },
+        {
+            "id": 176,
+            "portugues": "Política de Privacidade",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 177,
+            "portugues": "Esta Política de Privacidade descreve como o Portal Puxirum da TI — UFOPA coleta, utiliza, armazena e protege os dados pessoais dos usuários, em conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709\/2018).",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 178,
+            "portugues": "1. Dados Coletados",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "1. Yukuknon komo citopo.",
+            "traduzido": true
+        },
+        {
+            "id": 179,
+            "portugues": "Ao utilizar nossos serviços e criar uma conta, coletamos os seguintes dados pessoais:",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 180,
+            "portugues": "Nome completo: para identificação do usuário",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 181,
+            "portugues": "E-mail: para comunicação e recuperação de senha",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 182,
+            "portugues": "CPF: para emissão de certificados",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 183,
+            "portugues": "Telefone: para contato e suporte",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 184,
+            "portugues": "Dados de navegação: cookies essenciais para funcionamento do site",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 185,
+            "portugues": "2. Finalidade do Tratamento",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "2. Citopo epethiri.",
+            "traduzido": true
+        },
+        {
+            "id": 186,
+            "portugues": "Seus dados são utilizados exclusivamente para:",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "Yukuknon komo ero tak:",
+            "traduzido": true
+        },
+        {
+            "id": 187,
+            "portugues": "Gerenciar sua matrícula nos cursos oferecidos",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "Ekatimtopo komo yaw awewomtopo akirwamatopo.",
+            "traduzido": true
+        },
+        {
+            "id": 188,
+            "portugues": "Emitir certificados de conclusão",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "Karita niritho tohsom.",
+            "traduzido": true
+        },
+        {
+            "id": 189,
+            "portugues": "Enviar comunicações institucionais relacionadas aos cursos",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "Ekatimtopo komo poko tapota tohsom.",
+            "traduzido": true
+        },
+        {
+            "id": 190,
+            "portugues": "Garantir a segurança e o funcionamento adequado da plataforma",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 191,
+            "portugues": "Cumprir obrigações legais e regulatórias",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 192,
+            "portugues": "3. Cookies",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "3. Cookies.",
+            "traduzido": true
+        },
+        {
+            "id": 193,
+            "portugues": "Utilizamos cookies estritamente necessários para o funcionamento da plataforma, incluindo:",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 194,
+            "portugues": "Cookies de sessão (PHPSESSID): mantêm você logado durante a navegação",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "Cookies (PHPSESSID): awewomtopo tak logado.",
+            "traduzido": true
+        },
+        {
+            "id": 195,
+            "portugues": "Cookie de consentimento: registra sua aceitação desta política",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "Cookie: ero política tohsom.",
+            "traduzido": true
+        },
+        {
+            "id": 196,
+            "portugues": "Não utilizamos cookies de rastreamento, publicidade ou terceiros sem seu consentimento explícito.",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 197,
+            "portugues": "4. Compartilhamento de Dados",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "4. Yukuknon komo tohsom.",
+            "traduzido": true
+        },
+        {
+            "id": 198,
+            "portugues": "Seus dados pessoais não são compartilhados com terceiros sem seu consentimento, exceto:",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "Yukuknon komo nay cma ekseto:",
+            "traduzido": true
+        },
+        {
+            "id": 199,
+            "portugues": "Por determinação judicial ou requisição de órgãos reguladores",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 200,
+            "portugues": "Para emissão de certificados com validade legal",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 201,
+            "portugues": "5. Armazenamento e Segurança",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 202,
+            "portugues": "Os dados são armazenados em servidores seguros com criptografia de senhas (bcrypt) e medidas técnicas para prevenir acesso não autorizado. Mantemos seus dados pelo período necessário à prestação dos serviços ou enquanto houver obrigação legal.",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 203,
+            "portugues": "6. Direitos do Titular (Você)",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "6. Amoro yukuknon komo.",
+            "traduzido": true
+        },
+        {
+            "id": 204,
+            "portugues": "Garantimos os seguintes direitos previstos na LGPD:",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "Ero yukuknon komo LGPD tak:",
+            "traduzido": true
+        },
+        {
+            "id": 205,
+            "portugues": "Confirmação e acesso: saber quais dados tratamos",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 206,
+            "portugues": "Correção: atualizar dados incompletos ou desatualizados",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 207,
+            "portugues": "Exclusão: solicitar a remoção dos seus dados, exceto quando houver obrigação legal de retenção",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 208,
+            "portugues": "Portabilidade: solicitar a exportação dos seus dados",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "Portabilidade: yukuknon komo tohsom.",
+            "traduzido": true
+        },
+        {
+            "id": 209,
+            "portugues": "Revogação do consentimento: retirar seu consentimento a qualquer momento",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 210,
+            "portugues": "Para exercer seus direitos, entre em contato pelo e-mail: puxirumdati@gmail.com",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 211,
+            "portugues": "7. Base Legal",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "7. Base Legal.",
+            "traduzido": true
+        },
+        {
+            "id": 212,
+            "portugues": "O tratamento de seus dados é realizado com base no consentimento (art. 7º, I da LGPD), manifestado no momento do cadastro, e no cumprimento de obrigação legal (art. 7º, II) para emissão de certificados.",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 213,
+            "portugues": "8. Alterações nesta Política",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "8. Ero política aknamaxe awexitaw.",
+            "traduzido": true
+        },
+        {
+            "id": 214,
+            "portugues": "Esta política pode ser atualizada periodicamente. Recomendamos a revisão regular desta página. O uso continuado da plataforma após alterações constitui aceitação das novas condições.",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 215,
+            "portugues": "Portal Puxirum da TI — UFOPA",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "Puxirum TI Karita — UFOPA",
+            "traduzido": true
+        },
+        {
+            "id": 216,
+            "portugues": "Projeto de Extensão — Universidade Federal do Oeste do Pará",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 217,
+            "portugues": "Última atualização: maio de 2026",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "Yihcitopo: maio 2026.",
+            "traduzido": true
+        },
+        {
+            "id": 218,
+            "portugues": "Bem-vindo de volta",
+            "categoria": "auth",
+            "fonte": "login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 219,
+            "portugues": "Acesse sua conta para continuar aprendendo",
+            "categoria": "auth",
+            "fonte": "login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 220,
+            "portugues": "Senha",
+            "categoria": "auth",
+            "fonte": "login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 221,
+            "portugues": "Esqueci minha senha",
+            "categoria": "auth",
+            "fonte": "login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 222,
+            "portugues": "E-mail ou senha incorretos.",
+            "categoria": "auth",
+            "fonte": "login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 223,
+            "portugues": "Não tem uma conta?",
+            "categoria": "auth",
+            "fonte": "login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 224,
+            "portugues": "Cadastre-se",
+            "categoria": "auth",
+            "fonte": "login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 225,
+            "portugues": "Mostrar senha",
+            "categoria": "auth",
+            "fonte": "login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 226,
+            "portugues": "Crie sua conta",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 227,
+            "portugues": "Comece sua jornada tecnológica hoje mesmo",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 228,
+            "portugues": "Nome Completo",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 229,
+            "portugues": "CPF",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 230,
+            "portugues": "Confirmar Senha",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 231,
+            "portugues": "Li e aceito a Política de Privacidade e o tratamento dos meus dados pessoais conforme a LGPD.",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 232,
+            "portugues": "Criar Conta",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 233,
+            "portugues": "Já tem uma conta?",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 234,
+            "portugues": "Entre aqui",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 235,
+            "portugues": "As senhas não coincidem.",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "Senha komo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 236,
+            "portugues": "Você deve aceitar a Política de Privacidade para criar uma conta.",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "Karita ewari tohsom tak conta citopo.",
+            "traduzido": true
+        },
+        {
+            "id": 237,
+            "portugues": "E-mail ou CPF já cadastrado.",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 238,
+            "portugues": "Ocorreu um erro ao realizar o cadastro. Tente novamente.",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 239,
+            "portugues": "Recuperar Senha",
+            "categoria": "auth",
+            "fonte": "esqueci-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 240,
+            "portugues": "Informe seu e-mail e CPF para solicitar uma senha temporária",
+            "categoria": "auth",
+            "fonte": "esqueci-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 241,
+            "portugues": "Código de acesso temporário gerado com sucesso!",
+            "categoria": "auth",
+            "fonte": "esqueci-senha.php",
+            "waiwai": "Kahsi citopo kirwanhe!",
+            "traduzido": true
+        },
+        {
+            "id": 242,
+            "portugues": "Use o código abaixo para acessar sua conta:",
+            "categoria": "auth",
+            "fonte": "esqueci-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 243,
+            "portugues": "Este código expira em 48 horas. Após o login, você precisará criar uma nova senha.",
+            "categoria": "auth",
+            "fonte": "esqueci-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 244,
+            "portugues": "Ir para o Login",
+            "categoria": "auth",
+            "fonte": "esqueci-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 245,
+            "portugues": "Solicitação enviada com sucesso! Nossa equipe analisará seus dados e gerará uma senha temporária. Por favor, aguarde o contato ou tente o login em breve.",
+            "categoria": "auth",
+            "fonte": "esqueci-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 246,
+            "portugues": "Voltar para o Login",
+            "categoria": "auth",
+            "fonte": "esqueci-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 247,
+            "portugues": "Gerar Código Temporário",
+            "categoria": "auth",
+            "fonte": "esqueci-senha.php",
+            "waiwai": "Kahsi citopo",
+            "traduzido": true
+        },
+        {
+            "id": 248,
+            "portugues": "Os dados informados não coincidem com nossos registros.",
+            "categoria": "auth",
+            "fonte": "esqueci-senha.php",
+            "waiwai": "Yukuknon komo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 249,
+            "portugues": "Lembrou a senha?",
+            "categoria": "auth",
+            "fonte": "esqueci-senha.php",
+            "waiwai": "Senha yinponhe?",
+            "traduzido": true
+        },
+        {
+            "id": 250,
+            "portugues": "Criar Nova Senha",
+            "categoria": "auth",
+            "fonte": "nova-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 251,
+            "portugues": "Defina uma nova senha para sua conta",
+            "categoria": "auth",
+            "fonte": "nova-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 252,
+            "portugues": "Senha alterada com sucesso!",
+            "categoria": "auth",
+            "fonte": "nova-senha.php",
+            "waiwai": "Senha aknamaxe awexitaw kirwanhe!",
+            "traduzido": true
+        },
+        {
+            "id": 253,
+            "portugues": "Ir para o Painel",
+            "categoria": "auth",
+            "fonte": "nova-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 254,
+            "portugues": "Nova Senha",
+            "categoria": "auth",
+            "fonte": "nova-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 255,
+            "portugues": "Confirmar Nova Senha",
+            "categoria": "auth",
+            "fonte": "nova-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 256,
+            "portugues": "Alterar Senha",
+            "categoria": "auth",
+            "fonte": "nova-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 257,
+            "portugues": "A senha deve ter no mínimo 6 caracteres.",
+            "categoria": "auth",
+            "fonte": "nova-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 258,
+            "portugues": "Erro ao alterar a senha. Tente novamente.",
+            "categoria": "auth",
+            "fonte": "nova-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 259,
+            "portugues": "Mínimo 6 caracteres",
+            "categoria": "auth",
+            "fonte": "nova-senha.php",
+            "waiwai": "6 caracteres porinme piira",
+            "traduzido": true
+        },
+        {
+            "id": 260,
+            "portugues": "Repita a nova senha",
+            "categoria": "auth",
+            "fonte": "nova-senha.php",
+            "waiwai": "Cixapu senha cemamhom",
+            "traduzido": true
+        },
+        {
+            "id": 261,
+            "portugues": "Meus Cursos",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 262,
+            "portugues": "Meus Certificados",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 263,
+            "portugues": "Meus Dados",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 264,
+            "portugues": "Continue de onde você parou",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 265,
+            "portugues": "Você saiu do curso.",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "Ekatimtopo yaw nixkesi.",
+            "traduzido": true
+        },
+        {
+            "id": 266,
+            "portugues": "Você ainda não se matriculou em nenhum curso",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 267,
+            "portugues": "Explore nosso catálogo e comece a aprender agora mesmo!",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 268,
+            "portugues": "Explorar Cursos",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 269,
+            "portugues": "Turma:",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "Turma:",
+            "traduzido": true
+        },
+        {
+            "id": 270,
+            "portugues": "aulas",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 271,
+            "portugues": "Revisar Aulas",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 272,
+            "portugues": "Continuar",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 273,
+            "portugues": "Começar Agora",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 274,
+            "portugues": "Certificado",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 275,
+            "portugues": "Tem certeza que deseja sair deste curso?",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 276,
+            "portugues": "Sair da turma",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 277,
+            "portugues": "Sua avaliação:",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "Epethiri:",
+            "traduzido": true
+        },
+        {
+            "id": 278,
+            "portugues": "Avalie este curso:",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 279,
+            "portugues": "Alterar foto de perfil",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 280,
+            "portugues": "Erro ao fazer upload.",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 281,
+            "portugues": "Erro de conexão.",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "Conexão yaka.",
+            "traduzido": true
+        },
+        {
+            "id": 282,
+            "portugues": "Erro ao salvar avaliação.",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 283,
+            "portugues": "Fechar Curso",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "Ekatimtopo cehsom.",
+            "traduzido": true
+        },
+        {
+            "id": 284,
+            "portugues": "Nenhum vídeo disponível para esta aula.",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "Video tak nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 285,
+            "portugues": "Consulte os materiais complementares abaixo.",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "Karita komo yika nenpesi.",
+            "traduzido": true
+        },
+        {
+            "id": 286,
+            "portugues": "Sobre esta aula",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 287,
+            "portugues": "Esta aula não possui descrição adicional.",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "Ero ekatimtopo epethiri nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 288,
+            "portugues": "Materiais Complementares",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "Karita komo",
+            "traduzido": true
+        },
+        {
+            "id": 289,
+            "portugues": "Baixar",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "downloads",
+            "traduzido": true
+        },
+        {
+            "id": 290,
+            "portugues": "Anterior",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "Re",
+            "traduzido": true
+        },
+        {
+            "id": 291,
+            "portugues": "Aula Concluída",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "Ekatimtopo enatitopo.",
+            "traduzido": true
+        },
+        {
+            "id": 292,
+            "portugues": "Marcar como Concluída",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 293,
+            "portugues": "Próxima",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "Cixapu",
+            "traduzido": true
+        },
+        {
+            "id": 294,
+            "portugues": "Conteúdo do Curso",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 295,
+            "portugues": "Progresso",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 296,
+            "portugues": "Nenhum conteúdo disponível.",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "Karita komo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 297,
+            "portugues": "Seu navegador não suporta vídeos.",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "Browser video nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 298,
+            "portugues": "Parabens! Voce concluiu todas as aulas deste curso! Seu certificado ja esta disponivel.",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 299,
+            "portugues": "Acesso Temporariamente Bloqueado",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "Awewomtopo bloqueado.",
+            "traduzido": true
+        },
+        {
+            "id": 300,
+            "portugues": "Seu acesso a este curso foi suspenso pela administração. Você poderá acessar as aulas novamente em:",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 301,
+            "portugues": "Voltar ao Painel",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 302,
+            "portugues": "Gerencie suas informações pessoais e segurança",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 303,
+            "portugues": "Informações de Perfil",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 304,
+            "portugues": "Perfil atualizado com sucesso!",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "Kah yukuknon akirwamatopo kirwanhe!",
+            "traduzido": true
+        },
+        {
+            "id": 305,
+            "portugues": "Erro ao atualizar perfil.",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "Kah yukuknon akirwamatopo yaka.",
+            "traduzido": true
+        },
+        {
+            "id": 306,
+            "portugues": "O CPF não pode ser alterado.",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "CPF aknamaxe awexitaw nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 307,
+            "portugues": "Salvar Alterações",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 308,
+            "portugues": "Alterar Senha",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 309,
+            "portugues": "Senha Atual",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 310,
+            "portugues": "Atualizar Senha",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 311,
+            "portugues": "Senha alterada com sucesso!",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "Senha aknamaxe awexitaw kirwanhe!",
+            "traduzido": true
+        },
+        {
+            "id": 312,
+            "portugues": "Erro ao alterar senha.",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 313,
+            "portugues": "Senha atual incorreta.",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 314,
+            "portugues": "Excluir Conta",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 315,
+            "portugues": "Seus dados pessoais serão anonimizados e você perderá acesso a todos os cursos e certificados. Esta ação não pode ser desfeita.",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 316,
+            "portugues": "Solicitar Exclusão de Conta",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 317,
+            "portugues": "Tem certeza? Todos os seus dados serão removidos permanentemente.",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 318,
+            "portugues": "Para confirmar, digite EXCLUIR no campo abaixo e informe sua senha atual.",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 319,
+            "portugues": "Digite \"EXCLUIR\" para confirmar",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 320,
+            "portugues": "Sua senha atual",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 321,
+            "portugues": "Sim, excluir permanentemente",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 322,
+            "portugues": "Cancelar",
+            "categoria": "aluno",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 323,
+            "portugues": "Certificados emitidos para cursos concluídos",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 324,
+            "portugues": "Emitido em",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 325,
+            "portugues": "Código:",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 326,
+            "portugues": "Baixar PDF",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 327,
+            "portugues": "Aguardando validação",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 328,
+            "portugues": "Aguardando Emissão",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 329,
+            "portugues": "Curso",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 330,
+            "portugues": "Conclusão",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 331,
+            "portugues": "Status",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 332,
+            "portugues": "Seu certificado será disponibilizado aqui após a validação pela coordenação.",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 333,
+            "portugues": "Continue seus estudos",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "Nekatimyasi ro mak.",
+            "traduzido": true
+        },
+        {
+            "id": 334,
+            "portugues": "Você ainda não concluiu nenhum curso. Continue assistindo as aulas para obter seu certificado!",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 335,
+            "portugues": "Nenhum curso encontrado",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "Ekatimtopo komo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 336,
+            "portugues": "Matricule-se em um curso para começar sua jornada de aprendizado!",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 337,
+            "portugues": "Ver Cursos Disponíveis",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "Ekatimtopo komo nenpesi.",
+            "traduzido": true
+        },
+        {
+            "id": 338,
+            "portugues": "Tire dúvidas e compartilhe conhecimento com a comunidade",
+            "categoria": "forum",
+            "fonte": "forum\/index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 339,
+            "portugues": "Novo Tópico",
+            "categoria": "forum",
+            "fonte": "forum\/index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 340,
+            "portugues": "Nenhuma categoria ainda",
+            "categoria": "forum",
+            "fonte": "forum\/index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 341,
+            "portugues": "Os fóruns serão organizados por curso em breve.",
+            "categoria": "forum",
+            "fonte": "forum\/index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 342,
+            "portugues": "tópicos",
+            "categoria": "forum",
+            "fonte": "forum\/index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 343,
+            "portugues": "respostas",
+            "categoria": "forum",
+            "fonte": "forum\/index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 344,
+            "portugues": "Nenhum tópico ainda. Seja o primeiro!",
+            "categoria": "forum",
+            "fonte": "forum\/index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 345,
+            "portugues": "Fixado",
+            "categoria": "forum",
+            "fonte": "forum\/index.php",
+            "waiwai": "Fixado",
+            "traduzido": true
+        },
+        {
+            "id": 346,
+            "portugues": "Por",
+            "categoria": "forum",
+            "fonte": "forum\/index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 347,
+            "portugues": "Usuário removido",
+            "categoria": "forum",
+            "fonte": "forum\/index.php",
+            "waiwai": "Citopo yixkatopo.",
+            "traduzido": true
+        },
+        {
+            "id": 348,
+            "portugues": "visualizações",
+            "categoria": "forum",
+            "fonte": "forum\/index.php",
+            "waiwai": "nenpesi komo",
+            "traduzido": true
+        },
+        {
+            "id": 349,
+            "portugues": "Voltar ao Fórum",
+            "categoria": "forum",
+            "fonte": "forum\/topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 350,
+            "portugues": "Editar",
+            "categoria": "forum",
+            "fonte": "forum\/topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 351,
+            "portugues": "Excluir",
+            "categoria": "forum",
+            "fonte": "forum\/topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 352,
+            "portugues": "Tem certeza que deseja excluir este tópico? Todas as respostas serão removidas.",
+            "categoria": "forum",
+            "fonte": "forum\/topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 353,
+            "portugues": "Respostas",
+            "categoria": "forum",
+            "fonte": "forum\/topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 354,
+            "portugues": "Solução",
+            "categoria": "forum",
+            "fonte": "forum\/topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 355,
+            "portugues": "Marcar como solução",
+            "categoria": "forum",
+            "fonte": "forum\/topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 356,
+            "portugues": "Responder",
+            "categoria": "forum",
+            "fonte": "forum\/topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 357,
+            "portugues": "Escreva sua resposta...",
+            "categoria": "forum",
+            "fonte": "forum\/topic.php",
+            "waiwai": "Epethiri wara...",
+            "traduzido": true
+        },
+        {
+            "id": 358,
+            "portugues": "Publicar Resposta",
+            "categoria": "forum",
+            "fonte": "forum\/topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 359,
+            "portugues": "Faça login para responder.",
+            "categoria": "forum",
+            "fonte": "forum\/topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 360,
+            "portugues": "Token invalido.",
+            "categoria": "forum",
+            "fonte": "forum\/topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 361,
+            "portugues": "Compartilhe sua dúvida ou conhecimento com a comunidade",
+            "categoria": "forum",
+            "fonte": "forum\/new-topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 362,
+            "portugues": "Categoria",
+            "categoria": "forum",
+            "fonte": "forum\/new-topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 363,
+            "portugues": "Selecione uma categoria",
+            "categoria": "forum",
+            "fonte": "forum\/new-topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 364,
+            "portugues": "Título",
+            "categoria": "forum",
+            "fonte": "forum\/new-topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 365,
+            "portugues": "Ex: Dúvida sobre o módulo de redes",
+            "categoria": "forum",
+            "fonte": "forum\/new-topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 366,
+            "portugues": "Conteúdo",
+            "categoria": "forum",
+            "fonte": "forum\/new-topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 367,
+            "portugues": "Descreva sua dúvida ou compartilhe seu conhecimento...",
+            "categoria": "forum",
+            "fonte": "forum\/new-topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 368,
+            "portugues": "Publicar",
+            "categoria": "forum",
+            "fonte": "forum\/new-topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 369,
+            "portugues": "Editar Tópico",
+            "categoria": "forum",
+            "fonte": "forum\/edit-topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 370,
+            "portugues": "Voltar ao tópico",
+            "categoria": "forum",
+            "fonte": "forum\/edit-topic.php",
+            "waiwai": "Tapota tak yihcitopo.",
+            "traduzido": true
+        },
+        {
+            "id": 371,
+            "portugues": "Selecione...",
+            "categoria": "forum",
+            "fonte": "forum\/edit-topic.php",
+            "waiwai": "Menekaki...",
+            "traduzido": true
+        },
+        {
+            "id": 372,
+            "portugues": "Salvar Alterações",
+            "categoria": "forum",
+            "fonte": "forum\/edit-topic.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 373,
+            "portugues": "Espaço para dúvidas e debates sobre o curso",
+            "categoria": "forum",
+            "fonte": "forum\/index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 374,
+            "portugues": "Dashboard",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 375,
+            "portugues": "LMS & Cursos",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 376,
+            "portugues": "Builder de Aulas",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 377,
+            "portugues": "Documentos",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 378,
+            "portugues": "Portal & Conteúdo",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 379,
+            "portugues": "Biblioteca Mídia",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 380,
+            "portugues": "Parceiros",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 381,
+            "portugues": "Equipe",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 382,
+            "portugues": "Suporte",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 383,
+            "portugues": "Solicitações Senha",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "Senha menpesi komo.",
+            "traduzido": true
+        },
+        {
+            "id": 384,
+            "portugues": "Sistema",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 385,
+            "portugues": "Administradores",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 386,
+            "portugues": "Logs & Acessos",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 387,
+            "portugues": "Bem-vindo de volta,",
+            "categoria": "admin",
+            "fonte": "admin\/dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 388,
+            "portugues": "Mensagens",
+            "categoria": "admin",
+            "fonte": "admin\/dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 389,
+            "portugues": "Atividade Recente (Notícias)",
+            "categoria": "admin",
+            "fonte": "admin\/dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 390,
+            "portugues": "Ver Tudo",
+            "categoria": "admin",
+            "fonte": "admin\/dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 391,
+            "portugues": "Publicada",
+            "categoria": "admin",
+            "fonte": "admin\/dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 392,
+            "portugues": "Rascunho",
+            "categoria": "admin",
+            "fonte": "admin\/dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 393,
+            "portugues": "Status dos Cursos",
+            "categoria": "admin",
+            "fonte": "admin\/dashboard.php",
+            "waiwai": "Ekatimtopo anarmerpan komo.",
+            "traduzido": true
+        },
+        {
+            "id": 394,
+            "portugues": "Gerenciar",
+            "categoria": "admin",
+            "fonte": "admin\/dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 395,
+            "portugues": "Acesso Rápido ao Builder",
+            "categoria": "admin",
+            "fonte": "admin\/dashboard.php",
+            "waiwai": "Builder awewomtopo.",
+            "traduzido": true
+        },
+        {
+            "id": 396,
+            "portugues": "Monte suas aulas e módulos de forma intuitiva.",
+            "categoria": "admin",
+            "fonte": "admin\/dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 397,
+            "portugues": "Abrir Builder de Cursos",
+            "categoria": "admin",
+            "fonte": "admin\/dashboard.php",
+            "waiwai": "Ekatimtopo Builder ahrunkaki.",
+            "traduzido": true
+        },
+        {
+            "id": 398,
+            "portugues": "Gerenciar Cursos",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "Ekatimtopo akirwamatopo.",
+            "traduzido": true
+        },
+        {
+            "id": 399,
+            "portugues": "+ Novo Curso",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 400,
+            "portugues": "Curso excluído!",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "Ekatimtopo yixkatopo!",
+            "traduzido": true
+        },
+        {
+            "id": 401,
+            "portugues": "Curso salvo!",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "Ekatimtopo salvar kasko!",
+            "traduzido": true
+        },
+        {
+            "id": 402,
+            "portugues": "Curso atualizado!",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "Ekatimtopo akirwamatopo!",
+            "traduzido": true
+        },
+        {
+            "id": 403,
+            "portugues": "Curso reaberto! Matrículas anteriores foram removidas.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "Ekatimtopo ahrunkaki! Awewomtopo komo nixkesi.",
+            "traduzido": true
+        },
+        {
+            "id": 404,
+            "portugues": "Capa",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "Yukuknon",
+            "traduzido": true
+        },
+        {
+            "id": 405,
+            "portugues": "Nível",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "Anarmerpan",
+            "traduzido": true
+        },
+        {
+            "id": 406,
+            "portugues": "Abertura",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "Ahrunkaki",
+            "traduzido": true
+        },
+        {
+            "id": 407,
+            "portugues": "Ações",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "Citopo komo",
+            "traduzido": true
+        },
+        {
+            "id": 408,
+            "portugues": "Alunos",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 409,
+            "portugues": "Encerrar",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 410,
+            "portugues": "Reabrir",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 411,
+            "portugues": "Reabrir este curso? Todas as matrículas atuais serão removidas.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 412,
+            "portugues": "Nenhum curso cadastrado.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "Ekatimtopo komo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 413,
+            "portugues": "Editar Curso",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 414,
+            "portugues": "Novo Curso",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 415,
+            "portugues": "Título *",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "Yawno *",
+            "traduzido": true
+        },
+        {
+            "id": 416,
+            "portugues": "Descrição",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 417,
+            "portugues": "Duração (horas)",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 418,
+            "portugues": "Data de Abertura",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 419,
+            "portugues": "Os materiais ficarão disponíveis a partir desta data.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "Karita komo ero cirko tak cirko.",
+            "traduzido": true
+        },
+        {
+            "id": 420,
+            "portugues": "Imagem do Curso",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 421,
+            "portugues": "Imagem atual:",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 422,
+            "portugues": "Remover",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 423,
+            "portugues": "Nova imagem selecionada:",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 424,
+            "portugues": "Imagem marcada para remoção. Clique em Salvar Curso para confirmar.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 425,
+            "portugues": "Desfazer",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 426,
+            "portugues": "Destacar na página inicial",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 427,
+            "portugues": "Salvar Curso",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 428,
+            "portugues": "Deseja remover a imagem atual do curso?",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 429,
+            "portugues": "Token de segurança inválido. Recarregue a página e tente novamente.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 430,
+            "portugues": "O título é obrigatório.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 431,
+            "portugues": "Usuários Cadastrados",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/users.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 432,
+            "portugues": "Gerenciar contas de alunos registrados no sistema",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/users.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 433,
+            "portugues": "Buscar por nome, e-mail ou CPF...",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/users.php",
+            "waiwai": "Yawno, e-mail CPF cenaxe...",
+            "traduzido": true
+        },
+        {
+            "id": 434,
+            "portugues": "Total:",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/users.php",
+            "waiwai": "Naxe:",
+            "traduzido": true
+        },
+        {
+            "id": 435,
+            "portugues": "Telefone",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/users.php",
+            "waiwai": "Celula ke",
+            "traduzido": true
+        },
+        {
+            "id": 436,
+            "portugues": "Cadastro",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/users.php",
+            "waiwai": "Citopo",
+            "traduzido": true
+        },
+        {
+            "id": 437,
+            "portugues": "Nenhum usuário encontrado para esta busca.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/users.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 438,
+            "portugues": "Nenhum usuário cadastrado ainda.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/users.php",
+            "waiwai": "Citopo komo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 439,
+            "portugues": "Temporária",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/users.php",
+            "waiwai": "Temporária",
+            "traduzido": true
+        },
+        {
+            "id": 440,
+            "portugues": "Definida",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/users.php",
+            "waiwai": "Cirko",
+            "traduzido": true
+        },
+        {
+            "id": 441,
+            "portugues": "Usuário não encontrado.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/users.php",
+            "waiwai": "Citopo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 442,
+            "portugues": "Usuário removido permanentemente.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/users.php",
+            "waiwai": "Citopo yixkatopo.",
+            "traduzido": true
+        },
+        {
+            "id": 443,
+            "portugues": "Tem certeza que deseja excluir permanentemente o usuário? Isso removerá todas as matrículas, certificados e progressos deste aluno.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/users.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 444,
+            "portugues": "Gerenciar Materiais",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "Karita akirwamatopo.",
+            "traduzido": true
+        },
+        {
+            "id": 445,
+            "portugues": "Gerencie os materiais disponiveis para download pelos alunos",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 446,
+            "portugues": "Material excluido.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 447,
+            "portugues": "Material salvo com sucesso!",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "Karita salvar kasko kirwanhe!",
+            "traduzido": true
+        },
+        {
+            "id": 448,
+            "portugues": "Adicionar Material",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 449,
+            "portugues": "Editar Material",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 450,
+            "portugues": "Nome do Material",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 451,
+            "portugues": "Ex: Guia Pratico de PHP",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 452,
+            "portugues": "Tipo",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 453,
+            "portugues": "Curso (opcional)",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 454,
+            "portugues": "— Geral —",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "— Ahnoro —",
+            "traduzido": true
+        },
+        {
+            "id": 455,
+            "portugues": "(deixe vazio para manter)",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 456,
+            "portugues": "Enviar",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 457,
+            "portugues": "Destacar na pagina inicial",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 458,
+            "portugues": "Arquivo atual:",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "Arquivo cirko:",
+            "traduzido": true
+        },
+        {
+            "id": 459,
+            "portugues": "Todos os Materiais",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 460,
+            "portugues": "Arquivo",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 461,
+            "portugues": "Acoes",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "Citopo komo",
+            "traduzido": true
+        },
+        {
+            "id": 462,
+            "portugues": "Nenhum material cadastrado.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "Karita komo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 463,
+            "portugues": "Sem arquivo",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 464,
+            "portugues": "Informe um nome ou selecione um arquivo.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 465,
+            "portugues": "Erro no upload:",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 466,
+            "portugues": "Selecione um arquivo para enviar.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 467,
+            "portugues": "Inscrições",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/enrollments.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 468,
+            "portugues": "Exportar CSV",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/enrollments.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 469,
+            "portugues": "Data",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/enrollments.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 470,
+            "portugues": "Concluir",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/enrollments.php",
+            "waiwai": "Enatitopo",
+            "traduzido": true
+        },
+        {
+            "id": 471,
+            "portugues": "Finalizado",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/enrollments.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 472,
+            "portugues": "Marcar este curso como concluído para o aluno?",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/enrollments.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 473,
+            "portugues": "Nenhuma inscrição encontrada.",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/enrollments.php",
+            "waiwai": "Awewomtopo komo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 474,
+            "portugues": "Você",
+            "categoria": "admin",
+            "fonte": "admin\/login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 475,
+            "portugues": "E-mail ou senha inválidos.",
+            "categoria": "admin",
+            "fonte": "includes\/auth.php",
+            "waiwai": "E-mail senha yaka.",
+            "traduzido": true
+        },
+        {
+            "id": 476,
+            "portugues": "Senha temporária expirada. Solicite uma nova.",
+            "categoria": "admin",
+            "fonte": "includes\/auth.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 477,
+            "portugues": "Portal Puxirum da Tecnologia da Informação — UFOPA. Democratização do acesso às tecnologias da informação e inclusão digital na Amazônia.",
+            "categoria": "meta",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 478,
+            "portugues": "Início",
+            "categoria": "pagina",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 479,
+            "portugues": "Política de privacidade e proteção de dados do Portal Puxirum da TI — UFOPA, em conformidade com a LGPD.",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 480,
+            "portugues": "Meu Painel",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 481,
+            "portugues": "Portal Puxirum da TI — UFOPA",
+            "categoria": "marca",
+            "fonte": "footer.php",
+            "waiwai": "Puxirum TI Karita — UFOPA",
+            "traduzido": true
+        },
+        {
+            "id": 482,
+            "portugues": "Pular para o conteudo principal",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 483,
+            "portugues": "Portal Puxirum da TI",
+            "categoria": "meta",
+            "fonte": "header.php",
+            "waiwai": "Puxirum TI Karita",
+            "traduzido": true
+        },
+        {
+            "id": 484,
+            "portugues": "Ferramentas de acessibilidade",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 485,
+            "portugues": "PUXIRUM TI",
+            "categoria": "player",
+            "fonte": "player.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 486,
+            "portugues": "UFOPA — Campus Oriximiná Dr. Domingos Diniz",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 487,
+            "portugues": "Logs & Acessos",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 488,
+            "portugues": "puxirumdigital@ufopa.edu.br",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 489,
+            "portugues": "seu@email.com",
+            "categoria": "auth",
+            "fonte": "login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 490,
+            "portugues": "Seu nome completo",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 491,
+            "portugues": "000.000.000-00",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 492,
+            "portugues": "(00) 00000-0000",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 493,
+            "portugues": "••••••••",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 494,
+            "portugues": "100%",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 495,
+            "portugues": "A−",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 496,
+            "portugues": "A+",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 497,
+            "portugues": "puxirumdati@gmail.com",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 498,
+            "portugues": "@puxirumdati",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 499,
+            "portugues": "Geral",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 500,
+            "portugues": "Voltar",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 501,
+            "portugues": "Portal Puxirum",
+            "categoria": "meta",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 502,
+            "portugues": "Fórum:",
+            "categoria": "forum",
+            "fonte": "forum\/index.php",
+            "waiwai": "Forum:",
+            "traduzido": true
+        },
+        {
+            "id": 503,
+            "portugues": "estrelas",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 504,
+            "portugues": "estrela",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 505,
+            "portugues": "Sair",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 506,
+            "portugues": "Fechar menu",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 507,
+            "portugues": "+ Novo",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 508,
+            "portugues": "Salvar",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "salvar kasko",
+            "traduzido": true
+        },
+        {
+            "id": 509,
+            "portugues": "Editar Curso",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/courses.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 510,
+            "portugues": "Ir para Meus Cursos",
+            "categoria": "aluno",
+            "fonte": "certificados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 511,
+            "portugues": "Logo",
+            "categoria": "marca",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 512,
+            "portugues": "S\/C",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 513,
+            "portugues": "Quantidade de alunos:",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/course-students.php",
+            "waiwai": "Nekatimyasi komo naxe:",
+            "traduzido": true
+        },
+        {
+            "id": 514,
+            "portugues": "ENVIAR",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/post-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 515,
+            "portugues": "PUBLICAR",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/post-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 516,
+            "portugues": "SALVAR COMO RASCUNHO",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/post-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 517,
+            "portugues": "Galeria de Fotos",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 518,
+            "portugues": "E-mail",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "e-mail",
+            "traduzido": true
+        },
+        {
+            "id": 519,
+            "portugues": "puxirumdati@gmail.com",
+            "categoria": "privacidade",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 520,
+            "portugues": "100%",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 521,
+            "portugues": "Exercicios",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/materials.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 522,
+            "portugues": "inscricoes_abertas",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 523,
+            "portugues": "em_andamento",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 524,
+            "portugues": "concluido",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 525,
+            "portugues": "inscricao_aberta",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 526,
+            "portugues": "em_andamento",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 527,
+            "portugues": "concluido",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 528,
+            "portugues": "100%",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 529,
+            "portugues": "0%",
+            "categoria": "aluno",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 530,
+            "portugues": "assistindo",
+            "categoria": "aluno",
+            "fonte": "player.php",
+            "waiwai": "nekatimyasi",
+            "traduzido": true
+        },
+        {
+            "id": 531,
+            "portugues": "NAVEGAR",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/post-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 532,
+            "portugues": "NOTIFICAÇÃO",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/post-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 533,
+            "portugues": "botao",
+            "categoria": "admin",
+            "fonte": "admin\/pages\/post-form.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 534,
+            "portugues": "seu@email.com",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 535,
+            "portugues": "Mensagem Enviada",
+            "categoria": "contato",
+            "fonte": "contato.php",
+            "waiwai": "Tapota tohsom.",
+            "traduzido": true
+        },
+        {
+            "id": 536,
+            "portugues": "Portal Puxirum",
+            "categoria": "admin",
+            "fonte": "admin\/sidebar.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 537,
+            "portugues": "Acessibilidade",
+            "categoria": "acessibilidade",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 538,
+            "portugues": "puxirumdati@gmail.com",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 539,
+            "portugues": "Instagram",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 540,
+            "portugues": "UFOPA",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 541,
+            "portugues": "Acessibilidade",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 542,
+            "portugues": "Fórum do Curso",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 543,
+            "portugues": "Materiais",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 544,
+            "portugues": "Materiais do Curso",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 545,
+            "portugues": "Avaliações",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 546,
+            "portugues": "O que os alunos dizem",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 547,
+            "portugues": "avaliação(ões)",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "epethiri komo",
+            "traduzido": true
+        },
+        {
+            "id": 548,
+            "portugues": "Anônimo",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 549,
+            "portugues": "Nenhuma avaliação ainda. Seja o primeiro a avaliar!",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "Epethiri komo re. Amoro kmasika!",
+            "traduzido": true
+        },
+        {
+            "id": 550,
+            "portugues": "Inscreva-se neste curso",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 551,
+            "portugues": "Nome completo",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 552,
+            "portugues": "E-mail",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "e-mail",
+            "traduzido": true
+        },
+        {
+            "id": 553,
+            "portugues": "Telefone (opcional)",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 554,
+            "portugues": "Inscrever-se",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 555,
+            "portugues": "Inscrever-se",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 556,
+            "portugues": "Inscreva-se neste curso",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 557,
+            "portugues": "Inscreva-se neste curso",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 558,
+            "portugues": "Inscrições Abertas",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 559,
+            "portugues": "Em Andamento",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 560,
+            "portugues": "Concluído",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 561,
+            "portugues": "Inscrições Abertas",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 562,
+            "portugues": "Em Andamento",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 563,
+            "portugues": "Concluído",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 564,
+            "portugues": "Inscrições Abertas",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 565,
+            "portugues": "Em Andamento",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 566,
+            "portugues": "Concluído",
+            "categoria": "curso",
+            "fonte": "curso.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 567,
+            "portugues": "Inscrições Abertas",
+            "categoria": "curso",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 568,
+            "portugues": "Em Andamento",
+            "categoria": "curso",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 569,
+            "portugues": "Concluído",
+            "categoria": "curso",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 570,
+            "portugues": "Buscar cursos…",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "Ekatimtopo cenaxe...",
+            "traduzido": true
+        },
+        {
+            "id": 571,
+            "portugues": "Todos os níveis",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 572,
+            "portugues": "Iniciante",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 573,
+            "portugues": "Intermediário",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 574,
+            "portugues": "Avançado",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 575,
+            "portugues": "Todos os status",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 576,
+            "portugues": "Inscrições Abertas",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 577,
+            "portugues": "Em Andamento",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 578,
+            "portugues": "Concluído",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 579,
+            "portugues": "Filtrar",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 580,
+            "portugues": "Limpar",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 581,
+            "portugues": "Assistir",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 582,
+            "portugues": "Fórum",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 583,
+            "portugues": "Participar",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 584,
+            "portugues": "Nenhum curso encontrado.",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "Ekatimtopo komo nay cma.",
+            "traduzido": true
+        },
+        {
+            "id": 585,
+            "portugues": "vagas",
+            "categoria": "cursos",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 586,
+            "portugues": "Cursos e Oficinas",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 587,
+            "portugues": "Aprenda novas habilidades",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 588,
+            "portugues": "Materiais Gratuitos",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 589,
+            "portugues": "Recursos para download",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 590,
+            "portugues": "Depoimentos",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 591,
+            "portugues": "Histórias de sucesso",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 592,
+            "portugues": "Acessar",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 593,
+            "portugues": "Últimas Notícias",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 594,
+            "portugues": "Fique por dentro das novidades",
+            "categoria": "home-cards",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 595,
+            "portugues": "O que é o Puxirum da Tecnologia da Informação",
+            "categoria": "home-sobre",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 596,
+            "portugues": "O Puxirum TI é uma iniciativa da UFOPA que visa democratizar o acesso à tecnologia e promover a inclusão digital nas comunidades amazônicas.",
+            "categoria": "home-sobre",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 597,
+            "portugues": "Através de cursos gratuitos, oficinas práticas e materiais educativos, conectamos pessoas de todas as idades ao mundo digital, fortalecendo vínculos comunitários e gerando oportunidades.",
+            "categoria": "home-sobre",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 598,
+            "portugues": "Saiba Mais",
+            "categoria": "home-sobre",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 599,
+            "portugues": "O que está acontecendo",
+            "categoria": "home-noticias",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 600,
+            "portugues": "Acompanhe as últimas novidades e ações do projeto",
+            "categoria": "home-noticias",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 601,
+            "portugues": "Ler Mais →",
+            "categoria": "home-noticias",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 602,
+            "portugues": "Ver todas as notícias",
+            "categoria": "home-noticias",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 603,
+            "portugues": "Nossos Cursos",
+            "categoria": "home-cursos",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 604,
+            "portugues": "Capacitação gratuita para toda a comunidade",
+            "categoria": "home-cursos",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 605,
+            "portugues": "Ver detalhes",
+            "categoria": "home-cursos",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 606,
+            "portugues": "Materiais e Apostilas",
+            "categoria": "home-materiais",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 607,
+            "portugues": "Recursos gratuitos para seu aprendizado",
+            "categoria": "home-materiais",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 608,
+            "portugues": "O Que Dizem Nossos Alunos",
+            "categoria": "home-depoimentos",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 609,
+            "portugues": "Histórias reais de quem viveu a experiência Puxirum",
+            "categoria": "home-depoimentos",
+            "fonte": "index.php",
+            "waiwai": "Puxirum epethiri wara.",
+            "traduzido": true
+        },
+        {
+            "id": 610,
+            "portugues": "Ver Todos os Depoimentos",
+            "categoria": "home-depoimentos",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 611,
+            "portugues": "Registros do Projeto",
+            "categoria": "home-galeria",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 612,
+            "portugues": "Momentos dos nossos encontros e atividades",
+            "categoria": "home-galeria",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 613,
+            "portugues": "Ver Galeria Completa",
+            "categoria": "home-galeria",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 614,
+            "portugues": "Parcerias",
+            "categoria": "home-parceiros",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 615,
+            "portugues": "Instituições Parceiras",
+            "categoria": "home-parceiros",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 616,
+            "portugues": "Nossa Equipe",
+            "categoria": "home-equipe",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 617,
+            "portugues": "Quem Faz Acontecer",
+            "categoria": "home-equipe",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 618,
+            "portugues": "Faça Parte do Puxirum da TI",
+            "categoria": "home-cta",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 619,
+            "portugues": "Inscreva-se em nossos cursos gratuitos e transforme sua relação com a tecnologia. A inclusão digital começa aqui.",
+            "categoria": "home-cta",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 620,
+            "portugues": "Inscreva-se Já",
+            "categoria": "home-cta",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 621,
+            "portugues": "Portal Puxirum da TI — UFOPA. Tecnologia e inclusão na Amazônia.",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "Ya",
+            "traduzido": true
+        },
+        {
+            "id": 622,
+            "portugues": "&copy;",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 623,
+            "portugues": "Portal Puxirum da TI — UFOPA. Tecnologia e inclusão na Amazônia.",
+            "categoria": "footer",
+            "fonte": "footer.php",
+            "waiwai": "Ya",
+            "traduzido": true
+        },
+        {
+            "id": 624,
+            "portugues": "Criar Conta",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 625,
+            "portugues": "Entrar",
+            "categoria": "auth",
+            "fonte": "login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 626,
+            "portugues": "Cadastre-se",
+            "categoria": "auth",
+            "fonte": "login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 627,
+            "portugues": "Entre aqui",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 628,
+            "portugues": "Já tem uma conta?",
+            "categoria": "auth",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 629,
+            "portugues": "Não tem uma conta?",
+            "categoria": "auth",
+            "fonte": "login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 630,
+            "portugues": "Sair",
+            "categoria": "auth",
+            "fonte": "login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 631,
+            "portugues": "Login",
+            "categoria": "auth",
+            "fonte": "login.php",
+            "waiwai": "awewomtopo",
+            "traduzido": true
+        },
+        {
+            "id": 632,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "header.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 633,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "footer.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 634,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 635,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "sobre.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 636,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "contato.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 637,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "galeria.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 638,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "noticias.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 639,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "materiais.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 640,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "cursos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 641,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "depoimentos.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 642,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "forum\/index.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 643,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "privacidade.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 644,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "cadastro.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 645,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "login.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 646,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "esqueci-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 647,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "nova-senha.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 648,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "dashboard.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 649,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "certificados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 650,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "meus-dados.php",
+            "waiwai": "---",
+            "traduzido": false
+        },
+        {
+            "id": 651,
+            "portugues": "Portal Puxirum",
+            "categoria": "marca",
+            "fonte": "player.php",
+            "waiwai": "---",
+            "traduzido": false
+        }
+    ]
+}

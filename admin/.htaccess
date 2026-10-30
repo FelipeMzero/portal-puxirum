@@ -1,0 +1,6 @@
+# Admin acessivel via browser (protegido por login PHP)
+Options -Indexes
+
+<IfModule mod_headers.c>
+    Header always set X-Robots-Tag "noindex, nofollow"
+</IfModule>
